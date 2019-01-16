@@ -9,11 +9,14 @@ AWS EC2 (Win Server 2016) always have this and restricts almost every site. It w
 ### Install Chrome
 ### Install Git
 Search for git for windows usually brings up git-scm.com
+Download and execute the exe file.
 ### Install Ruby for windows
 Search for install ruby for windows, this will give you https://rubyinstaller.org/downloads/
 Download and execute the ruby+DevKit. To verify if ruby was installed
 In powershell, ps> ruby -v
 
 ### Install Rails
+Open powershell and install using gem
+ps> gem install rails
 
 
