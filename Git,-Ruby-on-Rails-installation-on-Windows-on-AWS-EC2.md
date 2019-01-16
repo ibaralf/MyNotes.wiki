@@ -7,6 +7,7 @@ AWS EC2 (Win Server 2016) always have this and restricts almost every site. It w
 
 ## Install Applications
 ### Install Chrome
+Download and install google chrome. 
 ### Install Git
 Search for git for windows usually brings up git-scm.com
 Download and execute the exe file.
